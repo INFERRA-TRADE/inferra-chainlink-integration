@@ -8,9 +8,14 @@ marketplaces, each with its own order book, and nothing reduces them to a value 
 against. Inferra Index is that value, and Chainlink CRE is how it reaches the chain without our key
 in the write path.
 
-Workflow source and receiver program: **[inferra-gpu-index-workflow](https://github.com/INFERRA-TRADE/inferra-gpu-index-workflow)**
-
 Board: **https://index.inferra.trade**
+
+## Repositories
+
+| | |
+|---|---|
+| **this repository** | How it works: pipeline, code walkthrough, on-chain addresses, trust caveats. Start here. |
+| [inferra-gpu-index-workflow](https://github.com/INFERRA-TRADE/inferra-gpu-index-workflow) | The source: the CRE workflow, its config, the Anchor receiver program the DON writes into, and the integration tests. |
 
 ## Status
 
