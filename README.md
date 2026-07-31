@@ -1,3 +1,5 @@
+![Inferra](assets/banner.png)
+
 # Inferra x Chainlink CRE
 
 **The price of a GPU hour, aggregated from live rental markets, validated by a Chainlink DON and
